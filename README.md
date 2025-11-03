@@ -66,7 +66,7 @@ PDFScope is a command-line application that enables intelligent searching throug
 ## 📦 Installation
 
 ```bash
-git clone https://github.com/yourusername/PDFScope.git
+git clone https://github.com/0vertake/PDFScope.git
 cd PDFScope
 pip install -r requirements.txt
 ```
@@ -132,7 +132,7 @@ This project is licensed under the MIT License.
 ---
 
 ## 👨‍💻 Author
-**Your Name**  
+**Milos Jovanovic**  
 GitHub: [0vertake](https://github.com/0vertake)  
 LinkedIn: [Milos Jovanovic](https://linkedin.com/in/milos-jovanovic-se)  
 Email: milosjovanovic519@gmail.com  
